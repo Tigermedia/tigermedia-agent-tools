@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "tigermedia-public-resources",
+  "version": "0.1.0",
+  "description": "Find Tiger Media pricing and tigerAPI developer resources through read-only tools.",
+  "author": {
+    "name": "Tiger Media",
+    "url": "https://tigermedia.co.il"
+  },
+  "homepage": "https://tigermedia.co.il/developers.md",
+  "repository": "https://github.com/Tigermedia/tigermedia-agent-tools",
+  "license": "MIT"
+}

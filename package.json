@@ -1,0 +1,31 @@
+{
+  "name": "tigermedia-agent-tools",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "JavaScript client and CLI for Tiger Media's public agent resources",
+  "homepage": "https://tigermedia.co.il/developers.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Tigermedia/tigermedia-agent-tools.git"
+  },
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": "./index.js",
+  "bin": {
+    "tigermedia": "./cli.js"
+  },
+  "files": [
+    "index.js",
+    "cli.js",
+    "plugin.json",
+    "mcp.json",
+    "skills",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  }
+}
